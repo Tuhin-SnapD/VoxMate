@@ -1,0 +1,28 @@
+# Core dependencies for Virtual Assistant
+
+# Text-to-Speech
+pyttsx3==2.99
+
+# Speech Recognition
+SpeechRecognition==3.14.3
+
+# Audio Input (Required for microphone support)
+PyAudio==0.2.14
+
+# Web Automation
+selenium==4.37.0
+
+# HTTP Requests
+requests==2.32.5
+
+# Random Facts
+randfacts==0.22.1
+
+# Environment Variables
+python-dotenv==1.0.0
+
+# Development dependencies (optional, for code quality)
+# Uncomment to install:
+# black==25.1.0
+# flake8==8.0.0
+# isort==5.13.2
