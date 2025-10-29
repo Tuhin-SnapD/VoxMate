@@ -1007,7 +1007,6 @@ If VoxMate helped you, please consider:
 
 ⭐ **Starring this repository**  
 🐦 **Sharing on social media**  
-☕ **[Buy us a coffee](https://buymeacoffee.com/voxmate)**  
 💝 **Contributing to the project**
 
 ---
