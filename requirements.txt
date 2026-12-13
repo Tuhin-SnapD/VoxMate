@@ -19,7 +19,7 @@ requests==2.32.5
 randfacts==0.22.1
 
 # Environment Variables
-python-dotenv==1.0.0
+python-dotenv==1.2.2
 
 # Development dependencies (optional, for code quality)
 # Uncomment to install:
